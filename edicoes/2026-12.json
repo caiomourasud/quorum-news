@@ -1,0 +1,71 @@
+{
+  "mes": 11,
+  "ano": 2026,
+  "ala": "Ala Ecoville",
+  "sigla": "QE",
+  "subtitulo": "Informativo do",
+  "titulo": "Quórum de Élderes",
+  "lema": "“Sede um”",
+  "lemaRef": "D&amp;C 38:27",
+  "cor": "#8A6A3E",
+  "imagemX": 44.7,
+  "imagemY": 50,
+  "discursos": [
+    {
+      "dia": "6",
+      "texto": "<a href=\"https://www.churchofjesuschrist.org/study/general-conference/2026/10/17soares?lang=por\"><strong>Um jejum mais elevado e mais sagrado</strong></a><a href=\"https://www.churchofjesuschrist.org/study/general-conference/2026/10/17soares?lang=por\"> - Élder Ulisses Soares</a>"
+    },
+    {
+      "dia": "13",
+      "texto": "<a href=\"https://www.churchofjesuschrist.org/study/general-conference/2026/10/19christofferson?lang=por\"><strong>“Oh! Sede sábios!”</strong></a><a href=\"https://www.churchofjesuschrist.org/study/general-conference/2026/10/19christofferson?lang=por\"> - Presidente D. Todd Christofferson</a>"
+    },
+    {
+      "dia": "20",
+      "texto": "<a href=\"https://www.churchofjesuschrist.org/study/general-conference/2026/10/21renlund?lang=por\"><strong>“Até quando não me crerão?”</strong></a><a href=\"https://www.churchofjesuschrist.org/study/general-conference/2026/10/21renlund?lang=por\"> - Élder Dale G. Renlund</a>"
+    },
+    {
+      "dia": "27",
+      "texto": ""
+    }
+  ],
+  "vemSegueMe": [
+    {
+      "dia": "6",
+      "texto": "<a href=\"https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49?lang=por\">“[Ele] tem prazer na benignidade”</a>"
+    },
+    {
+      "dia": "13",
+      "texto": "<a href=\"https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/50?lang=por\">“Santidade ao Senhor”</a>"
+    },
+    {
+      "dia": "20",
+      "texto": "<a href=\"https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/51?lang=por\">“Eu vos amei, diz o Senhor”</a>"
+    },
+    {
+      "dia": "27",
+      "texto": "<a href=\"https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/52?lang=por\">“Eis que este é o nosso Deus, a quem aguardávamos, e ele nos salvará”</a>"
+    }
+  ],
+  "anuncios": [
+    {
+      "destaque": "5",
+      "texto": "Um Show de Natal"
+    },
+    {
+      "destaque": "11",
+      "texto": "Jantar de Natal"
+    }
+  ],
+  "aniversariantes": [
+    {
+      "dia": "",
+      "nome": ""
+    }
+  ],
+  "mensagem": {
+    "texto": "Que todos demonstremos o puro amor de Cristo em nossa família, em nossa comunidade e em todas as nossas interações com os filhos de Deus.",
+    "autor": "Dallin H. Oaks",
+    "cargo": "Presidente de A Igreja de Jesus Cristo dos Santos dos Últimos Dias"
+  },
+  "imagem": "imagens/1568e1518b4178826625.jpg"
+}
