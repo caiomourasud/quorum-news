@@ -58,8 +58,20 @@
   ],
   "aniversariantes": [
     {
-      "dia": "",
-      "nome": ""
+      "dia": "08",
+      "nome": "Alysson Uresh Soares"
+    },
+    {
+      "dia": "09",
+      "nome": "Presidente Pedro"
+    },
+    {
+      "dia": "25",
+      "nome": "Jackson Cesar"
+    },
+    {
+      "dia": "31",
+      "nome": "Israel De Oliveira"
     }
   ],
   "mensagem": {
