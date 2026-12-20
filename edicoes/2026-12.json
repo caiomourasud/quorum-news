@@ -8,20 +8,20 @@
   "lema": "“Sede um”",
   "lemaRef": "D&amp;C 38:27",
   "cor": "#8A6A3E",
-  "imagemX": 79.8,
+  "imagemX": 53,
   "imagemY": 50,
   "discursos": [
     {
       "dia": "6",
-      "texto": "<a href=\"https://www.churchofjesuschrist.org/study/general-conference/2026/10/17soares?lang=por\"><strong>Um jejum mais elevado e mais sagrado</strong></a><a href=\"https://www.churchofjesuschrist.org/study/general-conference/2026/10/17soares?lang=por\"> - Élder Ulisses Soares</a>"
+      "texto": ""
     },
     {
       "dia": "13",
-      "texto": "<a href=\"https://www.churchofjesuschrist.org/study/general-conference/2026/10/19christofferson?lang=por\"><strong>“Oh! Sede sábios!”</strong></a><a href=\"https://www.churchofjesuschrist.org/study/general-conference/2026/10/19christofferson?lang=por\"> - Presidente D. Todd Christofferson</a>"
+      "texto": ""
     },
     {
       "dia": "20",
-      "texto": "<a href=\"https://www.churchofjesuschrist.org/study/general-conference/2026/10/21renlund?lang=por\"><strong>“Até quando não me crerão?”</strong></a><a href=\"https://www.churchofjesuschrist.org/study/general-conference/2026/10/21renlund?lang=por\"> - Élder Dale G. Renlund</a>"
+      "texto": ""
     },
     {
       "dia": "27",
@@ -48,36 +48,20 @@
   ],
   "anuncios": [
     {
-      "destaque": "5",
-      "texto": "Um Show de Natal"
-    },
-    {
-      "destaque": "11",
-      "texto": "Jantar de Natal"
+      "destaque": "14",
+      "texto": "Show de Talentos"
     }
   ],
   "aniversariantes": [
     {
-      "dia": "08",
-      "nome": "Alysson Uresh Soares"
-    },
-    {
-      "dia": "09",
-      "nome": "Presidente Pedro"
-    },
-    {
-      "dia": "25",
-      "nome": "Jackson Cesar"
-    },
-    {
-      "dia": "31",
-      "nome": "Israel De Oliveira"
+      "dia": "",
+      "nome": ""
     }
   ],
   "mensagem": {
-    "texto": "Que todos demonstremos o puro amor de Cristo em nossa família, em nossa comunidade e em todas as nossas interações com os filhos de Deus.",
-    "autor": "Dallin H. Oaks",
-    "cargo": "Presidente de A Igreja de Jesus Cristo dos Santos dos Últimos Dias"
+    "texto": "“Mesmo quando as coisas parecerem sombrias, daremos um passo à frente com fé, coragem e humildade e caminharemos em direção à luz do Salvador.”",
+    "autor": "Dieter F. Ucthdorf",
+    "cargo": "Dos Doze"
   },
-  "imagem": "imagens/9ed970554ee594461b6c.jpg"
+  "imagem": "imagens/d3428c215cf2024daa82.jpg"
 }
