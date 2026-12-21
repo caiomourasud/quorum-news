@@ -52,15 +52,15 @@
   ],
   "anuncios": [
     {
-      "destaque": "10:10",
+      "destaque": "<span style=\"font-size:20px\">10:10</span>",
       "texto": "Reunião do Quórum e Sociedade de Socorro"
     },
     {
-      "destaque": "10:40",
+      "destaque": "<span style=\"font-size:20px\">10:40</span>",
       "texto": "Escola Dominical"
     },
     {
-      "destaque": "11:10",
+      "destaque": "<span style=\"font-size:20px\">11:10</span>",
       "texto": "Reunião Sacramental"
     }
   ],
