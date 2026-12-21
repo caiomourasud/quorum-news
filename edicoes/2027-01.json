@@ -8,8 +8,8 @@
   "lema": "“Sede um”",
   "lemaRef": "D&amp;C 38:27",
   "cor": "#8A6A3E",
-  "imagemX": 79.8,
-  "imagemY": 50,
+  "imagemX": 50,
+  "imagemY": 80,
   "discursos": [
     {
       "dia": "3",
@@ -95,5 +95,5 @@
     "autor": "Rosemary K. Chibota",
     "cargo": "Presidente geral da Primária"
   },
-  "imagem": "imagens/9ed970554ee594461b6c.jpg"
+  "imagem": "imagens/ed364b4cb7d1f26f1b73.jpg"
 }
