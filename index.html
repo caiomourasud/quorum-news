@@ -848,7 +848,10 @@ async function api(metodo, caminho, corpo = null, token = lerToken()) {
   const r = await fetch(`https://api.github.com/repos/${github().repositorio}${caminho}`, {
     method: metodo, headers, body: texto, cache: 'no-store', keepalive: !!texto && texto.length < 60000, // termina mesmo se a aba fechar
   });
-  if (r.status === 401 && metodo === 'GET' && token && token === lerToken()) return api(metodo, caminho, corpo, ''); // chave vencida: lê sem ela
+  if (r.status === 401 && token && token === lerToken()) { // chave vencida: volta a só mostrar e lê sem ela
+    sairDaEdicao('O acesso para editar parou de funcionar, então o informativo ficou só para ver. Para editar de novo, toque no lápis e entre com a senha do quórum.');
+    if (metodo === 'GET') return api(metodo, caminho, corpo, '');
+  }
   if (!r.ok) { const e = new Error(`GitHub respondeu ${r.status}`); e.status = r.status; throw e; }
   return r.status === 204 ? null : r.json();
 }
@@ -1175,8 +1178,7 @@ $('formEntrar').addEventListener('submit', async e => {
   }
 });
 $('dlgCancelar').onclick = () => $('dlgEntrar').close();
-$('dlgSair').onclick = async () => {
-  await salvarNaNuvem();
+function sairDaEdicao(aviso) {
   try { localStorage.removeItem(CHAVE_TOKEN); } catch (e) { /* ok */ }
   $('dlgEntrar').close();
   fecharHistorico();
@@ -1184,7 +1186,11 @@ $('dlgSair').onclick = async () => {
   zerarDesfazer();
   renderPagina();
   atualizarModo();
-  toast('Você saiu. Este navegador agora só mostra o informativo.');
+  toast(aviso);
+}
+$('dlgSair').onclick = async () => {
+  await salvarNaNuvem();
+  sairDaEdicao('Você saiu. Este navegador agora só mostra o informativo.');
 };
 $('btnEntrar').onclick = () => abrirEntrar();
 $('btnQuem').onclick = () => abrirEntrar();
